@@ -1,15 +1,20 @@
-# Fashion-Store-
-Online Fashion Store Management System
+# Nothing To Wear
 
-Available Function
+A clothes shop where a full wardrobe empties onto a chair as you scroll. It works on phones and computers.
 
- * Customer Login / Register
- * Purchase
- * Order Tracking
- * Contact
+Redesigned by [Anjon](https://github.com/Anjon771).
 
- * Order Dispatch
- * Customer Management
- * Product management
- * Brand management
- * User Management
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on Fashion Store. The page, styles and scripts were rewritten; the pictures were drawn for this version.
